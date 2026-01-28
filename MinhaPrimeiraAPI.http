@@ -1,0 +1,34 @@
+@MinhaPrimeiraAPI_HostAddress = http://localhost:5092
+
+### Criar produto 1
+POST http://localhost:5092/api/produto
+Content-Type: application/json
+
+{
+  "nome": "Monitor",
+  "preco": 900,
+  "quantidadedeEstoque": 5
+}
+
+### Criar produto 2
+POST http://localhost:5092/api/produto
+Content-Type: application/json
+
+{
+  "nome": "Teclado",
+  "preco": 250,
+  "quantidadedeEstoque": 10
+}
+
+### Listar produtos
+GET http://localhost:5092/api/produto
+Accept: application/json
+
+### Venda (usa o id que aparecer no GET)
+POST http://localhost:5092/api/produto/venda
+Content-Type: application/json
+
+{
+  "produtoId": 0,
+  "quantidade": 2
+}
