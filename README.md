@@ -25,7 +25,7 @@ produto-api-dotnet/
 
 1. Clone o repositório:
    ```bash
-   git clone [https://github.com/annajseixas/produto-api-dotnet.git](https://github.com/annajseixas/produto-api-dotnet.git)
+   git clone [[https://github.com/annajseixas/produto-api-dotnet.git](https://github.com/annajseixas/produto-api-dotnet.git)
    cd produto-api-dotnet
    ```
 
